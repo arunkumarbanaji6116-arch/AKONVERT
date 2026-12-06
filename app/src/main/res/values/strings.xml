@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AKONVERT</string>
+    <string name="app_tagline">Convert. Transform. Simplify.</string>
+    <string name="share_convert_label">Convert with AKONVERT</string>
+    <string name="channel_conversion_name">Local Conversions</string>
+    <string name="channel_conversion_desc">Progress updates for local AKONVERT file processing</string>
+</resources>
